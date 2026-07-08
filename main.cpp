@@ -14,15 +14,15 @@ int main(){
   double aP;
   double bP;
 
-  aP *= a;
-  bP *= b;
-  std::cout << aP;
-/*
+  aP = a * a;
+  bP = b * b;
+
+  
   double somma = aP + bP;
 
   c = sqrt(somma);
 
   std::cout << "L'ipotenusa è uguale a: " << c; 
-*/
+  
   return 0;
 }
